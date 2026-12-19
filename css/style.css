@@ -1,0 +1,418 @@
+:root{
+    --color-brand: #FFCC00;
+    --brand-dark: #CAA100;
+    --brand-light: #FFE990;
+    --text: #DDDDDD;
+    --dark: #141418;
+
+    --font-primary: "Inter", sans-serif;
+    --font-accent: "Teko", sans-serif;
+
+    --space-lg: 128px;
+    --space-sm: 24px;
+}
+
+
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: var(--font-primary);
+    background-color: #14141B;
+}
+
+h1, h2, h3, h4{
+    color: white;
+    text-transform: uppercase;
+    font-family: var(--font-accent);
+    line-height: 90%;
+    font-size: 48px;
+}
+
+h2{
+    font-size: 48px;
+}
+
+h3{
+    font-size: 18px;
+}
+
+p{
+
+    color: #DDDDDD;
+    line-height: 130%;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.header{
+    
+    background-color: rgba(0, 0, 0, 0.3);
+    padding-top: var(--space-sm);
+    padding-bottom: var(--space-sm);
+    border-top: 3px solid var(--color-brand);
+
+    backdrop-filter: blur(10px);
+
+    width: 100%;
+    position: fixed;
+    top: 0;
+
+    /*Faz com que o header sobreponhas todas as imagens que possuem a propriedade "position"*/
+    z-index: 99999;
+}
+
+
+
+/*formatando o container que está dentro do header*/
+.header .container{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+/*todos os container*/
+.container{
+    width: 100%;
+    max-width: 1116px;
+    height: auto;
+    margin: 0 auto;
+
+}
+
+.menu{
+
+    display: flex;
+    column-gap: 100px;
+    
+}
+
+.menu a{
+    font-family: var(--font-accent);
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    text-transform: uppercase;
+
+}
+
+.menu a:hover{
+    color: var(--color-brand);
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/bg-hero.webp);
+    background-size: cover;
+    background-position: top right;
+
+    display: flex;
+    align-items: center;
+    
+}
+
+.hero .container{
+    margin-top: 100px;
+}
+
+.hero span{ 
+    color:  var(--brand-dark);
+    font-size: 20px;
+}
+
+.hero h1{
+    margin-top: 12px;
+    font-size: 112px;
+
+}
+
+.hero p{
+    font-size: 20px;
+    color: var(--text);
+    max-width: 832px;
+    margin-bottom: var(--space-sm);
+}
+
+.btn{
+    color: var(--dark);
+    text-decoration: none;
+
+    background-image: linear-gradient(to right, var(--color-brand), var(--brand-dark));
+
+    border-radius: 5px;
+    display: inline-block;
+    
+    padding: 12px 48px;
+}
+
+.quemsomos{
+    padding: var(--space-lg) 0;
+}
+
+.quemsomos .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-sm) ;
+}
+
+
+
+.missao{
+    background-image: url(../img/bg_missao.webp);
+    background-size: cover;
+    background-position: top right;
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+    text-align: center;
+
+}
+
+.missao p{
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.artistas{
+    padding: var(--space-lg) 0;
+}
+
+.artistas .container-artistas{
+    display: flex;
+    column-gap: var(--space-sm);
+}
+
+.artistas p{
+    max-width: 540px;
+}
+
+.container-artistas figure{
+    position: relative;
+}
+
+.artistas .container figcaption{
+    padding: 4px 10px;
+    text-decoration: none;
+    color:  var(--dark);
+    font-size: 16px;
+    background-color: var(--color-brand);
+    border-radius: 3px;
+
+    display: inline-block;
+
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+
+}
+
+.container-artistas img{
+    border-radius: 5px;
+}
+
+.agende{
+    background-image: url(../img/bg_agende.webp);
+    background-size: cover;
+    background-position: right;
+
+    padding: var(--space-lg) 0;
+}
+
+.agende p{
+    max-width: 736px;
+    margin-top: 0;
+}
+
+.depoimentos{
+    padding: var(--space-lg) 0;
+    text-align: center;
+
+}
+
+.depoimentos p{
+    font-size: 20px;
+    font-style: italic;
+}
+
+.depoimento{
+    font-size: 20px;
+    /*width: 834px;*/
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.depoimento span{
+    color: var(--color-brand);
+    font-size: 14px;
+}
+
+.faleconosco{
+    background-color: #000000;
+    padding: var(--space-lg) 0;
+
+}
+
+.faleconosco h2{
+    max-width: 548px;
+}
+
+.faleconosco p{
+    max-width:  544px;
+    max-height: 63px;
+    margin-bottom: 16px;
+}
+
+.faleconosco ul{
+    color: var(--text);
+
+    /*deixa a bolinha dentro do container*/
+    list-style-position: inside;
+
+}
+
+.faleconosco li{
+    margin-bottom: 6px;
+    
+}
+
+.faleconosco ul a{
+    color: var(--text);
+}
+
+.faleconosco ul a:hover{
+    color: var(--brand-dark);
+}
+
+.faleconosco .container{
+    display: flex;
+    align-items: center;
+    column-gap: var(--space-sm);
+}
+
+.footer .container{
+    padding: 48px 0;
+    background-color: #14141B;
+    display: flex;
+    justify-content: space-between;
+}
+
+.endereco p{
+    margin-top: 0;
+}
+
+.links{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6px;
+    column-gap: 12px;
+    
+}
+
+
+/*Media Queries - Condicionais para alteração do layout*/
+
+@media (max-width: 1010px){
+
+    :root{
+        --space-lg: 64px;
+
+    }
+
+    .container{
+        width: 95%;
+    }
+
+    .menu{
+        width: 100%;
+        position: absolute;
+        background-color: black;
+        top: 100px;
+        left: 0;
+        flex-direction: column;
+        
+        height: 100vh;
+    }
+
+    .menu a{
+        padding: 36px 12px;
+        border-bottom: var(--brand-light) 3px solid;
+    }
+
+    .barra{
+        width: 40px;
+        height: 3px;
+        background-color: var(--text);
+        margin-bottom: 3px; 
+    }
+
+    .hero{
+        height: 600px;
+    }
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .quemsomos .container{
+        flex-direction: column;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+
+    .img-quemsomos{
+        width: 100%;
+    }
+
+    .img-quemsomos img{
+        width: 100%;
+        height: 312px;
+        object-fit: cover;
+        object-position: bottom;
+    }
+
+    .container-artistas{
+        overflow-x: auto;
+    }
+
+   
+
+    .depoimentos p{
+        font-size: 18px;    
+    }
+
+    .faleconosco .container{
+        flex-direction: column;
+    }
+
+    .mapa, .mapa iframe{
+        width: 100%;
+    }
+
+    .footer .container{
+        flex-direction: column;
+    }
+
+    .footer p{
+        font-size: 14px;
+    }
+
+    .links{
+        justify-content: flex-start;
+    }
+}
